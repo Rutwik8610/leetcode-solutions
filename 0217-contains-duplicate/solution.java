@@ -1,8 +1,9 @@
 
 import java.util.HashSet;
 
-class Solution {
-    public boolean containsDuplicate(int[] nums) {
+public class Solution {
+
+    public static boolean containsDuplicate(int[] nums) {
 
         HashSet<Integer> set = new HashSet<>();
 
@@ -16,6 +17,15 @@ class Solution {
         }
 
         return false;
+    }
+
+    public static void main(String[] args) {
+
+        int[] nums = {1, 2, 3, 1};
+
+        boolean result = containsDuplicate(nums);
+
+        System.out.println("Contains Duplicate: " + result);
     }
 }
 
