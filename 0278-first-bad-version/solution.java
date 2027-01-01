@@ -2,6 +2,7 @@
       boolean isBadVersion(int version); */
 
 public class Solution extends VersionControl {
+    
     public int firstBadVersion(int n) {
         int left = 1;
         int right = n;
@@ -11,11 +12,13 @@ public class Solution extends VersionControl {
 
             if (isBadVersion(mid)) {
                 right = mid;
+
             } else {
                 left = mid + 1;
             }
         }
 
         return left;
+
     }
 }
